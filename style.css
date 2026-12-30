@@ -161,3 +161,38 @@ button:hover {
 #lessonPanel p {
     margin-bottom: 15px;
 }
+
+/* LESSON CONTENT */
+
+#lessonContent {
+    margin-top: 25px;
+    line-height: 1.8;
+}
+
+#lessonContent h3 {
+    margin-top: 25px;
+    margin-bottom: 12px;
+    color: #60a5fa;
+}
+
+#lessonContent p {
+    margin-bottom: 15px;
+    color: #cbd5e1;
+}
+
+#lessonContent ul {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+.answer-button {
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+    text-align: left;
+}
+
+#quizFeedback {
+    margin-top: 20px;
+    font-weight: bold;
+}
