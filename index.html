@@ -20,9 +20,55 @@
 
        <button id="startButton">Start Learning</button>
         
-     <section id="learning">
-    <h2>Your Learning Journey Starts Here</h2>
-    <p>Welcome! Let's master networking one lesson at a time.</p>
+    <section id="learning">
+
+    <h2>Your Learning Dashboard</h2>
+    <p>Choose a module and start building your networking knowledge.</p>
+
+    <div class="module-container">
+
+        <div class="module-card">
+            <h3>Module 01</h3>
+            <h4>Networking Fundamentals</h4>
+            <p>Understand networks, devices, and communication.</p>
+            <button class="module-button"
+                data-title="Networking Fundamentals"
+                data-description="Learn about LANs, WANs, routers, switches, clients, servers, and how devices communicate across a network.">
+                Begin Module
+            </button>
+        </div>
+
+        <div class="module-card">
+            <h3>Module 02</h3>
+            <h4>IP Addressing</h4>
+            <p>Learn IPv4, IPv6, subnetting, and addressing.</p>
+            <button class="module-button"
+                data-title="IP Addressing"
+                data-description="Explore IPv4, IPv6, subnet masks, gateways, private addresses, public addresses, and subnetting.">
+                Begin Module
+            </button>
+        </div>
+
+        <div class="module-card">
+            <h3>Module 03</h3>
+            <h4>Network Services</h4>
+            <p>Explore DNS, DHCP, and essential network services.</p>
+            <button class="module-button"
+                data-title="Network Services"
+                data-description="Understand DNS resolution, DHCP leases, ports, protocols, and the services that keep networks running.">
+                Begin Module
+            </button>
+        </div>
+
+    </div>
+
+    <div id="lessonPanel" hidden>
+        <h2 id="lessonTitle"></h2>
+        <p id="lessonDescription"></p>
+        <p>Lesson content coming soon!</p>
+    </div>
+
+</section>
 
     <div class="module-card">
         <h3>Module 1: Networking Fundamentals</h3>
