@@ -17,5 +17,7 @@ startLearning();
 let startButton = document.getElementById("startButton");
 
 startButton.addEventListener("click", function() {
-    alert("Let's learn networking!");
+    document.getElementById("learning").scrollIntoView({
+        behavior: "smooth"
+    });
 });
