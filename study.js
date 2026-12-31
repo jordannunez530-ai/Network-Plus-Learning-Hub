@@ -97,11 +97,13 @@ function renderCard() {
     controls.append(action(flipped ? "Show question" : "Reveal answer", () => {
         flipped = !flipped;
         render();
+        activity.querySelector("button").focus();
     }));
     controls.append(action("Next card", () => {
         cardIndex = (cardIndex + 1) % cards.length;
         flipped = false;
         render();
+        activity.querySelectorAll("button")[1].focus();
     }));
     activity.append(controls);
 }
@@ -116,6 +118,14 @@ function startQuiz(all) {
     } else {
         questions = studyTopics[topic].questions.map(q => ({q, index: topic}));
     }
+    questions = questions.map(item => {
+        const options = item.q[1].map((label, index) => ({label, correct: index === item.q[2]}));
+        for (let i = options.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [options[i], options[j]] = [options[j], options[i]];
+        }
+        return {index: item.index, q: [item.q[0], options.map(o => o.label), options.findIndex(o => o.correct), item.q[3]]};
+    });
     quiz = {questions, position: 0, answers: [], answered: false, finished: false};
 }
 function renderQuiz() {
