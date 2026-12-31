@@ -70,3 +70,14 @@ footer { border-top: 1px solid #28364c; padding: 20px; text-align: center; color
     html { scroll-behavior: auto; }
     * { transition: none !important; }
 }
+
+/* Study guide */
+.hero .study-link { display: inline-block; margin-top: 14px; color: #cce0ff; text-decoration: underline; }
+nav { display: flex; gap: 16px; }
+#learning > .module-card, main > .module-card { margin-top: 18px; }
+.module-card ol { padding-left: 24px; margin: 0; }
+.module-card li + li { margin-top: 5px; }
+.module-card details { width: 100%; }
+.module-card summary { color: #9bc5ff; cursor: pointer; font-weight: 650; }
+.module-card details p { margin-top: 10px; }
+.module-card a { text-decoration: underline; }
