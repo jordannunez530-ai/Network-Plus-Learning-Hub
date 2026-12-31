@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,81 +6,59 @@
     <title>CompTIA Network+ Learning Hub</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <header>
-        <h1>CompTIA Network+ Learning Hub</h1>
-        <p>Your personal IT learning platform.</p>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">N+</span> Learning Hub</a>
+            <nav aria-label="Main navigation">
+                <a href="#learning">Modules</a>
+            </nav>
+        </div>
     </header>
-
-    <main>
-        <h2>Welcome to your dashboard</h2>
-        <p>Learn. Practice. Troubleshoot. Master.</p>
-
-       <button id="startButton">Start Learning</button>
-        
-    <section id="learning">
-
-    <h2>Your Learning Dashboard</h2>
-    <p>Choose a module and start building your networking knowledge.</p>
-
-    <div class="module-container">
-
-        <div class="module-card">
-            <h3>Module 01</h3>
-            <h4>Networking Fundamentals</h4>
-            <p>Understand networks, devices, and communication.</p>
-            <button class="module-button"
-                data-title="Networking Fundamentals"
-                data-description="Learn about LANs, WANs, routers, switches, clients, servers, and how devices communicate across a network.">
-                Begin Module
-            </button>
-        </div>
-
-        <div class="module-card">
-            <h3>Module 02</h3>
-            <h4>IP Addressing</h4>
-            <p>Learn IPv4, IPv6, subnetting, and addressing.</p>
-            <button class="module-button"
-                data-title="IP Addressing"
-                data-description="Explore IPv4, IPv6, subnet masks, gateways, private addresses, public addresses, and subnetting.">
-                Begin Module
-            </button>
-        </div>
-
-        <div class="module-card">
-            <h3>Module 03</h3>
-            <h4>Network Services</h4>
-            <p>Explore DNS, DHCP, and essential network services.</p>
-            <button class="module-button"
-                data-title="Network Services"
-                data-description="Understand DNS resolution, DHCP leases, ports, protocols, and the services that keep networks running.">
-                Begin Module
-            </button>
-        </div>
-
-    </div>
-
-   <div id="lessonPanel" hidden>
-    <h2 id="lessonTitle"></h2>
-    <p id="lessonDescription"></p>
-
-    <div id="lessonContent"></div>
-</div>
-    </div>
-
-</section>
-
-    <div class="module-card">
-        <h3>Module 1: Networking Fundamentals</h3>
-        <p>Learn the basics of computer networking.</p>
-        <button>Begin Module</button>
-    </div>
-</section>
-        
-</section>
+    <main id="home">
+        <section class="hero" aria-labelledby="welcome-title">
+            <div class="eyebrow">CompTIA Network+ · Study dashboard</div>
+            <h1 id="welcome-title">Your networking study space.</h1>
+            <p>Build your knowledge one module at a time with lessons and quick knowledge checks.</p>
+            <button id="startButton" type="button">Start Learning <span aria-hidden="true">→</span></button>
+        </section>
+        <section id="learning" aria-labelledby="dashboard-title">
+            <div class="section-heading">
+                <div class="eyebrow">Study library</div>
+                <h2 id="dashboard-title">Learning Dashboard</h2>
+                <p>Choose a module to explore.</p>
+            </div>
+            <div class="module-container">
+                <article class="module-card">
+                    <span class="module-number">Module 01</span>
+                    <h3>Networking Fundamentals</h3>
+                    <p>Understand networks, devices, and communication.</p>
+                    <button type="button" class="module-button" data-title="Networking Fundamentals"
+                        data-description="Learn about LANs, WANs, routers, switches, clients, servers, and how devices communicate across a network.">Begin Module <span aria-hidden="true">→</span></button>
+                </article>
+                <article class="module-card">
+                    <span class="module-number">Module 02</span>
+                    <h3>IP Addressing</h3>
+                    <p>Learn IPv4, IPv6, subnetting, and addressing.</p>
+                    <button type="button" class="module-button" data-title="IP Addressing"
+                        data-description="Explore IPv4, IPv6, subnet masks, gateways, private addresses, public addresses, and subnetting.">View Module <span aria-hidden="true">→</span></button>
+                </article>
+                <article class="module-card">
+                    <span class="module-number">Module 03</span>
+                    <h3>Network Services</h3>
+                    <p>Explore DNS, DHCP, and essential network services.</p>
+                    <button type="button" class="module-button" data-title="Network Services"
+                        data-description="Understand DNS resolution, DHCP leases, ports, protocols, and the services that keep networks running.">View Module <span aria-hidden="true">→</span></button>
+                </article>
+            </div>
+            <section id="lessonPanel" hidden aria-labelledby="lessonTitle">
+                <h2 id="lessonTitle"></h2>
+                <p id="lessonDescription"></p>
+                <div id="lessonContent"></div>
+            </section>
+        </section>
     </main>
-    
+    <footer>Network+ Learning Hub</footer>
     <script src="script.js"></script>
 </body>
 </html>
